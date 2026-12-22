@@ -1,0 +1,47 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+service-account*.json
+.claude/settings.local.json
+
+# Node / web
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Python / backend
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Flutter / mobile
+.dart_tool/
+build/
+*.iml
+.flutter-plugins
+.flutter-plugins-dependencies
+android/key.properties
+*.jks
+*.keystore
+ios/Pods/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
